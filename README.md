@@ -26,6 +26,7 @@ This repository provides a minimal starting point with:
 ├── tests/
 │   └── cli.rs
 ├── Cargo.toml
+├── CLAUDE.md
 ├── GEMINI.md
 ├── LICENSE
 ├── .gitignore
