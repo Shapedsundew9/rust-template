@@ -32,7 +32,6 @@ if [[ ! -f "$ANTIGRAVITY_SETTINGS" ]]; then
         "/workspaces"
     ],
     "executionMode": "accept-edits",
-    "model": "Gemini 3.8 Flash (High)",
     "permissions": {
         "allow": [
             "write_file(*)",
@@ -42,7 +41,6 @@ if [[ ! -f "$ANTIGRAVITY_SETTINGS" ]]; then
             "search_web(*)"
         ],
         "deny": [
-            "command(rm -rf)",
             "command(sudo)"
         ],
         "ask": []
