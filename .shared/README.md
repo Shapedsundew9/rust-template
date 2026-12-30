@@ -1,6 +1,6 @@
 # Shared Development
 
-This repository contains shared development environment configuration and tools that should be kept synchronized across projects. For example, style guides, generic AI prompts, etc.
+This repository contains shared development environment configuration and tools that should be kept synchronized across projects. For example, style guides, etc.
 
 ## Setup
 
@@ -64,8 +64,6 @@ This gives you the best of both worlds:
 - It protects and preserves intentional merge commits (like your .shared subtree).
 
 ## Usage
-
-To make best use of the configuration use symbolic links, e.g. `ln -s .shared/ai/core/prompts/* .github/prompts/`
 
 ### Syncing with the shared repository
 
